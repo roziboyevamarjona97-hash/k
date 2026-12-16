@@ -1,5 +1,5 @@
 import os
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8729235570:AAEghVrKjFpZv2CiA2dQ3Q1gao0F-OnNWHw")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "2010030869"))
-DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://b_g2kk_user:MTdgVhvEwufbaUit0zWoM3M8XHy39Zdy@dpg-dcgcaejl550s73ekgbpg-a.oregon-postgres.render.com/b_g2kk")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8983376147:AAG5STiTBU5qtAx1Q9LzIg7jepAl8yDQgFQ")
+ADMIN_ID = int(os.getenv("ADMIN_ID", "8158743624"))
+DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://b_qok1_user:SfAVsi6raE7PfHAj2qcgJzHNABZcqvhn@dpg-dchcdq5bedkc73ea4es0-a.oregon-postgres.render.com/b_qok1")
